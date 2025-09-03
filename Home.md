@@ -39,8 +39,11 @@ perl vyinn.pl -c 2_2,2_01
 ```
 查看'test'目录下生成的测试辅助图2_2,2_01_0.jpg文件：
 ![2_2,2_01_0](https://github.com/user-attachments/assets/2b74a5b6-4847-4a50-8425-953cb851cf6d)  
-反复调整文字坐标和变形参数，印面佈局理想后，添加破残斑点強度等效果参数。
+重新设置印框宽度，设置印框框线宽度及与文字内容的间距，添加破残斑点強度效果，反复调整文字坐标、变形参数，直至效果理想。
 ```
+frame_width=250
+frame_outline0=10,4
+
 effect_brokenspots=30
 
 yin_coords=/
@@ -52,7 +55,7 @@ yin_trans=/
 1,1,-0.5,0|1.05,1,-0.5,0|/
 ```
 ![2_2,2_01_0](https://github.com/user-attachments/assets/85699e23-38d1-4ab4-8557-2cb2fe27d5b8)  
-印章最终生成图在yins目录下：
+### 第四步：印章最终生成图在yins目录下：
 ![2_2,2_01_0_paper](https://github.com/user-attachments/assets/5a0eda65-bb19-4baa-bf0d-5a619e848b37)
 
 
